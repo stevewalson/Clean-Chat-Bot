@@ -9,7 +9,7 @@
 <body>
 
 <div class="header">
-    <div class="bot-logo">Clean Chat Bot</div>
+    <a href="index.html" class="bot-logo">Clean Chat Bot</a>
     <div class="nav">
         <a href="terms.html">Terms</a>
         <a href="privacy.html">Privacy</a>
@@ -18,33 +18,35 @@
 
 <div class="container">
     <h1>Privacy Policy</h1>
-    <p>Last updated: 11/12/2026</p>
+    <p>Last updated: December 5, 2026</p>
 
     <h2>1. Overview</h2>
-    <p>This Privacy Policy explains how Clean Chat Bot ("the Bot") handles data when you use it within your Discord server. We are committed to transparency and respect user privacy above all else.</p>
+    <p>This Privacy Policy explains how Clean Chat Bot ("the Bot") handles data when you use it in a Discord server. Our goal is to moderate inappropriate language while keeping message and server data private.</p>
 
-    <h2>2. Data We *Do Not* Collect</h2>
-    <p>To provide a zero-clutter voice channel experience, we prioritize data minimizations. Clean Chat Bot does NOT store, save, or persistently collect any of the following:</p>
+    <h2>2. Data We Do Not Store or Share</h2>
+    <p>Clean Chat Bot does not store or share messages, server details, or member information with third parties. In particular, the Bot does not maintain a persistent database of:</p>
     <ul>
-        <li>Message content (your chat messages).</li>
-        <li>User IDs, usernames, or user avatars.</li>
-        <li>Server details, configurations, or roles.</li>
+        <li>Message content or deleted messages.</li>
+        <li>User IDs, usernames, avatars, or profiles.</li>
+        <li>Server IDs, server configurations, roles, or permissions.</li>
     </ul>
 
-    <h2>3. Data Handling & Use (Real-time Processing)</h2>
-    <p>When the Bot detects that a voice channel is empty, it requires access to certain real-time data to perform its deletion task. This data is processed immediately and is not stored after use:</p>
+    <h2>3. Real-Time Moderation</h2>
+    <p>To remove swearing and hurtful language, the Bot receives Discord message data needed to check and moderate messages. It processes that data in real time and does not save message content after processing.</p>
+    <p>The Bot may also review existing inappropriate messages after startup or restart, as part of its startup recovery feature. Messages that it identifies for deletion are removed through Discord's API.</p>
     <ul>
-        <li><strong>Channel Metadata:</strong> The unique ID of the voice channel and the Server ID to identify where to clear messages.</li>
-        <li><strong>User State:</strong> The information that users have joined or left a voice channel (used only to detect if the channel is currently empty).</li>
-        <li><strong>Message Identifiers:</strong> The unique IDs of text messages within the voice channel, required to fetch and issue deletion commands. (The actual *content* of the message is ignored by our standard cleaning algorithm).</li>
+        <li><strong>Message data:</strong> Used only to identify and remove inappropriate content.</li>
+        <li><strong>Discord-provided identifiers:</strong> Used temporarily when the Bot interacts with Discord servers and messages.</li>
+        <li><strong>Runtime information:</strong> Used only to operate, restart, and maintain moderation functionality.</li>
     </ul>
 
     <h2>4. Data Storage and Third-Party Access</h2>
-    <p>Because we do not collect persistent data, there is no data to share with third parties, sell, or disclose. All message deletion commands are processed through standard Discord API calls, and the final state of deletion is managed solely by Discord.</p>
+    <p>The Bot does not sell, store, or share user or server data with third parties for advertising or other purposes. Data provided by Discord is handled only as needed to perform moderation and is subject to Discord's own platform policies.</p>
+    <p>If Discord or hosting infrastructure providers temporarily process technical data to deliver their services, that processing is governed by those providers' policies.</p>
 
     <h2>5. Your Rights & Data Erasure</h2>
-    <p>Your right to erasure is guaranteed because the Bot does not save your data in the first place. Once a message is deleted from the voice channel by the Bot, the deletion is final on our end.</p>
-    <p>The core function of the Bot is to delete data (messages). If you wish to stop this data processing, simply remove (kick/ban) the Bot from your Server.</p>
+    <p>Because the Bot does not maintain a database of message or member records, there is no retained Bot record to request or erase. A message deleted by the Bot is removed from the server in accordance with Discord's deletion behavior.</p>
+    <p>To stop the Bot from processing server messages, remove or disable it in your Server. Server owners and administrators can also revoke its permissions.</p>
 
     <h2>6. Changes to This Policy</h2>
     <p>We reserve the right to update this Privacy Policy to reflect changes in how the Bot functions. Any updates will be posted here with a new "Last Updated" date.</p>
